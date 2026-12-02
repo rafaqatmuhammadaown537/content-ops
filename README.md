@@ -4,6 +4,8 @@ AI-assisted content operations for solo social media managers.
 
 Managing content alone means juggling an idea bank, a posting calendar, captions for five platforms and a folder of half-finished drafts. content-ops puts that workflow in one page: type a topic, get a seven-day posting plan with hooks, captions, hashtags, CTAs and per-platform posting times, then track every post from idea to published.
 
+**Live app:** https://rafaqatmuhammadaown537.github.io/content-ops/
+
 ## What it does
 
 - **Planner** — turn one topic into a 7-day plan. Each day gets a platform, hook, caption skeleton, hashtag set, CTA and a suggested posting time based on per-platform presets.
